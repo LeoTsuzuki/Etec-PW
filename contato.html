@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria Chingiling</title>
+    <link rel="stylesheet" href="CSS/estilo.css">
+    <style>
+
+        #principal div{
+            transform: translate(30%);
+            text-align: center;
+            background-color: #ecf0f1;
+            border-radius: 10px;
+            width: 60%;
+            height: 450px;
+            box-shadow: 2px 3px 5px rgba(0,0,0,0.1);
+        }
+
+        #principal div img{
+            margin-top: 25px ;
+            width: 400px;
+            border: 3px solid  rgb(7, 58, 2);
+        }
+        
+        #barra-lateral img{
+            margin-left: 10px;
+            width: 50px;
+        }
+
+        #barra-lateral ul{
+            list-style: none;
+            padding: 0;
+        }
+
+        #barra-lateral h3{
+            text-align: center;
+        }
+
+        #container div{
+            display: flex;
+        }
+        #container p{
+            margin-top: 20px;
+            margin-left: 5px;
+        }
+        #container img{
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="banner">
+        <img src="IMG/logo.png" alt="logo">
+        <h1>Pizzaria ChingLing</h1>
+        <img src="IMG/logo.png" alt="logo">
+    </header>
+
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html"><strong>| Ínicio |</strong></a></li>
+            <li><a href="pizzas.html"><strong>| Pizzas |</strong></a></li>
+            <li><a href="contato.html"><strong>| Contato |</strong></a></li>
+        </ul>
+    </nav>
+
+    <main id="conteudo">
+        <section id="principal">
+            <h2>Um toque exótico, um sabor inesquecível.</h2>
+            <p>Tem dúvidas, sugestões, elogios ou só quer conversar sobre qual borda recheada combina melhor com calabresa? Estamos aqui pra isso!
+
+                Você pode nos chamar de várias formas – até sinal de fumaça funciona (desde que venha com cheiro de pizza).</p>
+            <div><img src="IMG/imagem_contato.jpg" alt="imagem pagina de contato"></div>
+        </section>
+        <aside id="barra-lateral">
+            <h3>Contato</h3>
+            <div id="container">
+                <div>
+                    <img src="IMG/telefone.png" alt="">
+                    <p><strong>Telefone da pizzaria: (11) 1234-5678</strong></p>
+                </div>
+                <div>
+                    <img src="IMG/whatsapp.png" alt="">
+                    <p><strong>WhatsApp rápido: (11) 91234-5678</strong></p>
+                </div>
+                <div>
+                    <img src="IMG/gmail.png" alt="">
+                    <p><strong>atendimento@chinglingpizza.com</strong></p>
+                </div>
+            </div>
+        </aside>
+        <footer id="rodape">@2025 - Desenvolvido por Leonardo Tsuzuki</footer>
+
+    </main>
+</body>
+</html>

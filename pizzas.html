@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria Chingiling</title>
+    <link rel="stylesheet" href="CSS/estilo.css">
+    <style>
+        h3{
+            text-align: center;
+        }
+
+        #principal img{
+            width: 400px;
+            transform: translate(67%);
+            border: 2px solid black;
+        }
+        #principal ul{
+        list-style: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="banner">
+        <img src="IMG/logo.png" alt="logo">
+        <h1>Pizzaria ChingLing</h1>
+        <img src="IMG/logo.png" alt="logo">
+    </header>
+
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html"><strong>| Ínicio |</strong></a></li>
+            <li><a href="pizzas.html"><strong>| Pizzas |</strong></a></li>
+            <li><a href="contato.html"><strong>| Contato |</strong></a></li>
+        </ul>
+    </nav>
+
+    <main id="conteudo">
+        <section id="principal">
+            <h2 style="text-align: justify;">Aqui, cada pizza é preparada com ingredientes selecionados e um toque especial que transforma qualquer momento em uma verdadeira experiência gastronômica.</h2>
+            <h3>Pizzas Clássicas 🔥</h3>
+            <img src="IMG/classicas.jpg" alt="imagem de pizzas classicas">
+            <ul>
+                <li><strong>Mussarela (R$45)</strong> – Queijo derretido, molho artesanal de tomate e orégano fresco. Simples, irresistível e sempre perfeita.</li>
+                <br>
+                <li><strong>Calabresa (R$50)</strong> – Fatias finas de calabresa defumada, cebola roxa e molho da casa.</li>
+                <br>
+                <li><strong>Portuguesa (R$48)</strong> – Presunto, ovos, azeitonas, cebola e pimentão. Um clássico que conquista todas as mesas.</li>
+                <br>
+                <li><strong>Frango com Catupiry (R$52)</strong> – Frango desfiado temperado com especiarias e o cremoso catupiry original.</li>
+            </ul>
+            <h3>Pizzas Especiais 🥢</h3>
+            <img src="IMG/especiais.jpg" alt="imagem de uma pizza especial">
+            <ul>
+                <li><strong>ChingLing Oriental (R$60)</strong> – Frango agridoce, abacaxi caramelizado, cebolinhas e gergelim torrado.</li>
+                <br>
+                <li><strong>Teriyaki Supreme (R$60)</strong> – Carne bovina em tiras com molho teriyaki, pimentões coloridos e queijo mussarela.</li>
+                <br>
+                <li><strong>Veggie Zen (R$55)</strong> – Legumes salteados no shoyu, tofu grelhado e leve toque de gengibre.</li>
+                <br>
+                <li><strong>Hot Roll Pizza (R$65)</strong> – Inspirada no sushi! Base crocante com cream cheese, salmão defumado e molho tarê.</li>
+            </ul>
+            <h3>Pizzas Vegetarianas 🌱</h3>
+            <img src="IMG/vegerarianas.jpg" alt="imagem de uma pizza vegetariana">
+            <ul>
+                <li><strong>Marguerita (R$45)</strong> – Tomates frescos, mussarela de búfala e manjericão.</li>
+                <br>
+                <li><strong>Funghi Especial (R$58)</strong> – Cogumelos salteados no azeite trufado e parmesão.</li>
+                <br>
+                <li><strong>Caprese ChingLing (R$55)</strong> – Queijo branco, tomate cereja e pesto artesanal.</li>
+            </ul>
+            <h3>Pizzas Doces 🍫</h3>
+            <img src="IMG/doces.jpg" alt="imagem de uma pizza doce">
+            <ul>
+                <li><strong>Chocolate ChingLing (R$58)</strong> – Chocolate ao leite derretido, morangos frescos e raspas de chocolate branco.</li>
+                <br>
+                <li><strong>Banana Caramelada (R$55)</strong> – Banana flambada com canela e calda de caramelo.</li>
+                <br>
+                <li><strong>Romeu e Julieta (R$55)</strong> – Goiabada cremosa e queijo minas gratinado.</li>
+            </ul>
+        </section>
+        <aside id="barra-lateral">
+            <h3>Monte sua pizza!</h3>
+            <strong>
+                <p style="text-align:center; color: black;background-color:wheat; border-radius: 10px; padding: 5px; box-shadow: 2px 3px 3px black;">Sinta-se parte da cozinha ChingLing! <br> <br>
+                    Escolha a massa, o molho, os ingredientes e crie a pizza perfeita para o seu paladar.
+                    Aqui, quem manda é o sabor que você imagina.</p>
+            </strong>
+            <form action="">
+                <fieldset>
+                    <legend>Escolha a Massa:</legend>
+                    <label>
+                        <input type="radio" name="massa" value="fina" required>Massa Fina
+                    </label>
+                    <br>
+                    <label>
+                        <input type="radio" name="massa" value="grossa">Massa Grossa
+                    </label>
+                    <br>
+                    <label>
+                        <input type="radio" name="massa" value="integral">Massa Integral
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Escolha o Molho:</legend>
+                    <label>
+                        <input type="radio" name="molho" value="tomate" required>Molho de tomate
+                    </label>
+                    <br>
+                    <label>
+                        <input type="radio" name="molho" value="barbecue">Molho Barbecue
+                    </label>
+                    <br>
+                    <label>
+                        <input type="radio" name="molho" value="cremoso">Molho Cremoso
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Escolha os ingredientes:</legend>
+                    <label>
+                        <input type="checkbox" name="ingredientes" value="mussarela">Mussarela
+                    </label>
+                    <br>
+                    <label>
+                        <input type="checkbox" name="ingredientes" value="calabresa">Calabresa
+                    </label>
+                    <br>
+                    <label>
+                        <input type="checkbox" name="ingredientes" value="frango">Frango desfiado
+                    </label>
+                    <br>
+                    <label>
+                        <input type="checkbox" name="ingredientes" value="tomate">Tomate fresco
+                    </label>
+                    <br>
+                    <label>
+                        <input type="checkbox" name="ingredientes" value="pimentão">Pimentão
+                    </label>
+                    <br>
+                    <label>
+                        <input type="checkbox" name="ingredientes" value="azeitona">Azeitona
+                    </label>
+                    <br>
+                    <label>
+                        <input type="checkbox" name="ingredientes" value="presunto">Presunto
+                    </label>
+                    <br>
+                    <label>
+                        <input type="checkbox" name="ingredientes" value="bacon">Bacon
+                    </label>
+                    <br>
+                    <label>
+                        <input type="checkbox" name="ingredientes" value="champignon">Champignon
+                    </label>
+                </fieldset>
+                <button type="submit">Realizar pedido</button>
+            </form>
+        </aside>
+        <footer id="rodape">@2025 - Desenvolvido por Leonardo Tsuzuki</footer>
+
+    </main>
+</body>
+</html>
